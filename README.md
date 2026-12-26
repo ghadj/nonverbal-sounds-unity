@@ -4,8 +4,6 @@ Real-time recognition of nonverbal sounds (laughter, clapping, coughing, and the
 
 **Course project** · 2022 · C# · Unity · Apache-2.0 · Archived
 
-Kept for reference and not maintained.
-
 ## Overview
 
 [YAMNet](https://www.tensorflow.org/hub/tutorials/yamnet) is a deep network that predicts 521 audio event classes from the AudioSet corpus [1]. This project runs it inside Unity: it listens to the microphone, classifies the incoming audio, and shows the recognised sound on screen when the model is confident.
@@ -54,9 +52,9 @@ Developed in 2022 as a course project.
 
 ## References
 
-1. J. F. Gemmeke et al. Audio Set: An ontology and human-labeled dataset for audio events. *ICASSP*, 2017. [doi:10.1109/ICASSP.2017.7952261](https://doi.org/10.1109/ICASSP.2017.7952261)
-2. [YAMNet](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet), TensorFlow Model Garden.
-3. [kaiidams/YamNetUnityDemo](https://github.com/kaiidams/YamNetUnityDemo), YAMNet prediction demo on Unity Barracuda.
+1. J. F. Gemmeke, D. P. W. Ellis, D. Freedman, A. Jansen, W. Lawrence, R. C. Moore, M. Plakal and M. Ritter. Audio Set: An ontology and human-labeled dataset for audio events. *2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)*, pp. 776–780, 2017. [doi:10.1109/ICASSP.2017.7952261](https://doi.org/10.1109/ICASSP.2017.7952261)
+2. TensorFlow. YAMNet. *tensorflow/models*, GitHub. [github.com/tensorflow/models](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet)
+3. K. Iida. YamNetUnityDemo: YAMNet prediction demo on Unity Barracuda. *kaiidams/YamNetUnityDemo*, GitHub. [github.com/kaiidams/YamNetUnityDemo](https://github.com/kaiidams/YamNetUnityDemo)
 
 ## License
 
