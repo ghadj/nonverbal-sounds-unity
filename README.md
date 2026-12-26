@@ -1,8 +1,10 @@
-# Nonverbal sounds in Unity
+# Nonverbal Sounds in Unity
 
 Real-time recognition of nonverbal sounds (laughter, clapping, coughing, and the rest of the 521 AudioSet classes) from the microphone in Unity, using the YAMNet model on Unity Barracuda.
 
-> **Status:** archived. A 2022 course project, kept for reference and not maintained.
+**Course project** · 2022 · C# · Unity · Apache-2.0 · Archived
+
+Kept for reference and not maintained.
 
 ## Overview
 
@@ -58,4 +60,4 @@ Developed in 2022 as a course project.
 
 ## License
 
-[Apache-2.0](LICENSE), the same license as YamNetUnityDemo, on which this project is based. Changes listed above © 2022 Georgios Hadjiantonis.
+[Apache-2.0](LICENSE) © 2022 Georgios Hadjiantonis, for the changes listed above. Based on YamNetUnityDemo, also under Apache-2.0.
