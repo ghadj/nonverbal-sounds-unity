@@ -4,8 +4,6 @@ Real-time recognition of nonverbal sounds (laughter, clapping, coughing, and the
 
 **Course project** · 2022 · C# · Unity · Apache-2.0 · Archived
 
-Kept for reference and not maintained.
-
 ## Overview
 
 [YAMNet](https://www.tensorflow.org/hub/tutorials/yamnet) is a deep network that predicts 521 audio event classes from the AudioSet corpus [1]. This project runs it inside Unity: it listens to the microphone, classifies the incoming audio, and shows the recognised sound on screen when the model is confident.
